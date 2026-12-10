@@ -1,3 +1,0 @@
-Ellipse 14 2
-Ellipse 13 8
-Triangle 13 17 16
