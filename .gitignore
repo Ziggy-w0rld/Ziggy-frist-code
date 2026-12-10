@@ -1,0 +1,14 @@
+# Visual Studio build output / user state
+x64/
+Debug/
+Release/
+.vs/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.idb
+*.lastbuildstate
+*.log
+*.exe
